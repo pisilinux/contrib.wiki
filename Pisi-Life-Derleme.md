@@ -1,4 +1,4 @@
-**Welcome to the pisilife 2 Repo wiki!**
+**Pisi life deposundan derleyip kurulum yapmak**
 ***
 
 
