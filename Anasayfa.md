@@ -21,5 +21,6 @@ Depo adresi :  https://github.com/pisilinux/pisilife-2/raw/master/pisi-index.xml
 Uçbirim(Konsol) açın ve aşağıda ki komut ile depoyu ekleyin.<br>
 `sudo pisi ar pisilife https://github.com/pisilinux/pisilife-2/raw/master/pisi-index.xml.xz`
 
+Depoları güncellemek için:
 
-
+`sudo pisi emup`
