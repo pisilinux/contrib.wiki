@@ -1,1 +1,1 @@
-dsfsf
+Pisi Linux wiki : http://wiki.pisilinux.org/
