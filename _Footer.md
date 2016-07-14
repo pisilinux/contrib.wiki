@@ -1,1 +1,1 @@
-Pisi Linux wiki : http://wiki.pisilinux.org/
+Pisi Linux wiki : http://wiki.pisilinux.org | Pisi Linux: http://pisilinux.org
