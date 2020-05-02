@@ -9,7 +9,7 @@ Pisi life, sahipli ve 3. taraf lisanlara sahip paketlerin barındırıldığı d
 
 Paket yöneticisini açın,sağ üst kısımdan ayarlar'ı açın.
 
-![screenshot](https://s31.postimg.org/xrq4wnsvv/Paket_yoneticisi_ayarlari.png)
+![screenshot](https://i.pinimg.com/originals/25/97/7c/25977cf2827f15747796209b3cbcebd0.png)
 
 Depolar sekmesine girin.<br>
 
